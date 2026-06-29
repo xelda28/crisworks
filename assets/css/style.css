@@ -1,0 +1,42 @@
+/* Appended for Homepage */
+
+:root {
+  --gold: #c5a059;
+  --dark: #212529;
+}
+
+.text-gold {
+  color: var(--gold);
+}
+
+.btn-gold {
+  background-color: var(--gold);
+  color: white;
+  border-radius: 50px;
+}
+
+.btn-gold:hover {
+  background-color: #b08d4a;
+  color: white;
+}
+
+.hero-banner {
+  min-height: 500px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  color: white;
+  position: relative;
+}
+
+.hero-banner::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+}
+
